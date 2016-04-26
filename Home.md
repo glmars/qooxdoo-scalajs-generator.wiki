@@ -14,5 +14,6 @@
 5. `List.getSelection()` has return type different from `qx.data.Array`
 6. generate `var`/`val` for Qooxdoo properies
 7. qx.IMap doesn't work! Need change this to:
-    * js.Dynamic (for use with js.Dynamic.literal)
+    * js.Dynamic (for use with js.Dynamic.literal)  
+or to js.Any as param type and js.Dynamic as return type?
     * or special trait for concrete place!
