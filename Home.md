@@ -14,3 +14,4 @@
 8. break single generated file to one file for class
 9. fix errors and warnings (see console out/err after tool run)
 10. don't generate methods which are implemented by mixin
+11. don't generate ` = js.native` for interface methods
