@@ -15,3 +15,4 @@
 6. generate `var`/`val` for Qooxdoo properies
 7. change qx.IMap to special trait
 8. break single generated file to one file for class
+9. fix errors and warnings (see console out/err after tool run)
