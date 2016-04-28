@@ -6,7 +6,6 @@
     * `override` (param name)
     * `lazy` (param name)
     * `match` (method name)
-3. generate mixins as traits. fro example, `qx.locale.MTranslation` was generated as class!!!
 4. `AbstractRequest._createTransport` returns package name `request` by Qooxdoo API
 5. `List.getSelection()` has return type different from `qx.data.Array`
 6. generate `var`/`val` for Qooxdoo properies
