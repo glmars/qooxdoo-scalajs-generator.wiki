@@ -1,11 +1,8 @@
 # TODO
-1. scala keyword escaping
-    * `type` (in package name)
-    * `type` (param name)
-    * `object` (param name)
-    * `override` (param name)
-    * `lazy` (param name)
+1. scala keyword escaping (and method renaming), do we need `@JSName` on escaping/renaming method?
     * `match` (method name)
+    * finalize (method name)
+    * clone (method name)
 4. `AbstractRequest._createTransport` returns package name `request` by Qooxdoo API
 5. `List.getSelection()` has return type different from `qx.data.Array`
 6. generate `var`/`val` for Qooxdoo properies
