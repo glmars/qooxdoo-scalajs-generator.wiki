@@ -12,3 +12,4 @@
 10. don't generate methods which are implemented by mixin
 11. don't generate ` = js.native` for interface methods
 12. are there static methods in mixins? current code process its, need move statics to object or delete code.
+13. generate comments
