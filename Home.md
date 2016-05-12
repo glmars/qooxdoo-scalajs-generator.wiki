@@ -17,3 +17,4 @@
     * addListener
     * hasListener
     * removeListener
+15. BaseArray methods: remove or ...?
