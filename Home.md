@@ -18,3 +18,4 @@
     * hasListener
     * removeListener
 15. BaseArray methods: remove or ...?
+16. NativeScrollBar var type for `knobFactor` property
